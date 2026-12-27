@@ -1,0 +1,262 @@
+{
+ "v": 1,
+ "at": "2026-12-27",
+ "items": [
+  {
+   "c": "deal",
+   "d": "2026-12-25",
+   "a": 0,
+   "t": [
+    "L'Europe compte 57 nouvelles licornes en 2026, selon TechCrunch",
+    "Europe minted 57 new unicorns in 2026, TechCrunch counts"
+   ],
+   "s": [
+    "TechCrunch recense 57 nouvelles licornes liées à l'Europe en 2026, soit plus d'une par semaine. Une licorne est une société non cotée valorisée au moins 1 Md$ : c'est une valorisation, pas un gain déjà encaissé.",
+    "TechCrunch counts 57 new unicorns with European roots in 2026, more than one a week. A unicorn is a private company valued at $1B or more: that is a valuation, not a gain already cashed in."
+   ],
+   "o": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "pl": "valora"
+  },
+  {
+   "c": "exit",
+   "d": "2026-12-23",
+   "a": 0,
+   "t": [
+    "Oviva va racheter HelloBetter pour ajouter la santé mentale",
+    "Oviva to buy HelloBetter to add mental healthcare"
+   ],
+   "s": [
+    "Oviva, société suisse de santé numérique, a signé un accord pour racheter l'allemand HelloBetter. Le prix n'est pas communiqué. La finalisation est attendue au premier trimestre 2027 : signer un accord et le finaliser sont deux étapes différentes.",
+    "Oviva, a Swiss digital health company, has signed a deal to buy Germany's HelloBetter. The price is undisclosed. Closing is expected in the first quarter of 2027: signing a deal and closing it are two different steps."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/",
+   "pl": "liquida"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-23",
+   "a": 250,
+   "t": [
+    "Kintai obtient jusqu'à 250 M€ de dette auprès de Pollen Street",
+    "Kintai secures up to €250M in debt from Pollen Street"
+   ],
+   "s": [
+    "Cette société espagnole de prêt aux PME obtient une ligne de crédit de Pollen Street Capital, dont 50 M€ engagés au départ. C'est de la dette, pas une levée en capital : elle finance les prêts aux clients.",
+    "The Spanish SME lender gets a credit facility from Pollen Street Capital, with €50M committed at the start. This is debt, not an equity round: it funds the loans to customers."
+   ],
+   "o": "IBS Intelligence",
+   "u": "https://ibsintelligence.com/ibsi-news/kintai-secures-e250m-facility-from-pollen-street-to-expand-sme-lending/",
+   "pl": "gradia"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-22",
+   "a": 19,
+   "t": [
+    "Einride obtient plus de 20 M$ sans émettre de nouvelles actions",
+    "Einride secures over $20M without issuing new shares"
+   ],
+   "s": [
+    "Le suédois du camion électrique et autonome, coté au Nasdaq, obtient plus de 20 M$ adossés à un contrat client. Le prêteur n'est pas communiqué. Ce financement est non dilutif : la part des actionnaires ne baisse pas.",
+    "The Swedish electric and autonomous truck company, listed on Nasdaq, secures over $20M backed by a customer contract. The lender is undisclosed. This financing is non-dilutive: shareholders' stakes do not shrink."
+   ],
+   "o": "GlobeNewswire",
+   "u": "https://www.globenewswire.com/news-release/2026/12/22/3425823/0/en/einride-secures-more-than-20-million-in-non-dilutive-financing-backed-by-a-customer-contract.html",
+   "pl": "dilutia"
+  },
+  {
+   "c": "exit",
+   "d": "2026-12-22",
+   "a": 0,
+   "t": [
+    "SAP en négociations exclusives pour racheter le français Pigment",
+    "SAP in exclusive talks to acquire France's Pigment"
+   ],
+   "s": [
+    "SAP veut racheter Pigment, éditeur français de logiciels de planification, avec une finalisation prévue au premier semestre 2027. Le prix n'est pas communiqué ; la presse parle d'environ 3 Md$. Rien n'est encore conclu : il faut consulter les salariés et obtenir l'accord des autorités.",
+    "SAP wants to buy Pigment, a French planning software maker, with closing expected in the first half of 2027. The price is undisclosed; press reports say about $3B. Nothing is final yet: staff must be consulted and regulators must approve."
+   ],
+   "o": "SAP",
+   "u": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+   "pl": "liquida"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-22",
+   "a": 0,
+   "t": [
+    "Quantum Systems valorisé 11 Md$ avec une extension de série D",
+    "Quantum Systems hits $11B valuation in Series D extension"
+   ],
+   "s": [
+    "Le fabricant allemand de drones a signé une première partie de son extension de série D, à une valorisation de 11 Md$, contre environ 8 Md$ en juillet. Le montant levé n'est pas communiqué. La clôture finale est prévue début 2027.",
+    "The German drone maker signed the first closing of its Series D extension at an $11B valuation, up from about $8B in July. The amount raised is undisclosed. The final closing is planned for early 2027."
+   ],
+   "o": "WOWTALE",
+   "u": "https://en.wowtale.net/2026/12/25/236667/",
+   "pl": "valora"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-21",
+   "a": 21,
+   "t": [
+    "Desert Ant Labs lève 21 M€ en amorçage pour l'IA embarquée",
+    "Desert Ant Labs raises €21M seed for on-device AI"
+   ],
+   "s": [
+    "Plural et Relentless mènent ensemble ce tour d'amorçage. La startup conçoit des modèles d'IA qui tournent directement sur les téléphones et ordinateurs, pour réduire les coûts du cloud et mieux protéger les données.",
+    "Plural and Relentless co-lead this seed round. The startup builds AI models that run directly on phones and laptops, to cut cloud costs and better protect data."
+   ],
+   "o": "Tech.eu",
+   "u": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+   "pl": "gradia"
+  },
+  {
+   "c": "exit",
+   "d": "2026-12-21",
+   "a": 30,
+   "t": [
+    "Wolters Kluwer rachète Zeno pour 30 M€ au maximum",
+    "Wolters Kluwer buys Zeno for up to €30M"
+   ],
+   "s": [
+    "Le groupe néerlandais rachète cette startup d'IA juridique de Rotterdam. Il paie 20 M€ tout de suite ; le reste dépend d'objectifs de performance. C'est un complément de prix (earn-out) : le montant annoncé est un plafond.",
+    "The Dutch group buys this Rotterdam legal AI startup. It pays €20M upfront; the rest depends on performance targets. This is an earn-out: the headline price is a maximum."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/",
+   "pl": "liquida"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-21",
+   "a": 23,
+   "t": [
+    "Earendil lève 25 M$ en amorçage pour ses agents IA",
+    "Earendil raises $25M seed for its AI agents"
+   ],
+   "s": [
+    "La startup viennoise, qui développe un outil open source pour agents IA, lève 25 M$. Le tour est mené par Union Square Ventures, Accel et Balderton Capital. Le directeur général est un ancien investisseur de Balderton : le réseau compte dans le sourcing.",
+    "The Vienna startup, which builds an open-source tool for AI agents, raises $25M. The round is led by Union Square Ventures, Accel and Balderton Capital. The CEO is a former Balderton investor: networks matter in sourcing."
+   ],
+   "o": "Trending Topics",
+   "u": "https://www.trendingtopics.eu/earendil-funding-25-million-dollars/",
+   "pl": "sourcia"
+  },
+  {
+   "c": "fonds",
+   "d": "2026-12-18",
+   "a": 0,
+   "t": [
+    "Les rendements de fonds Sequoia vus par un grand LP",
+    "Sequoia fund returns as seen by a major LP"
+   ],
+   "s": [
+    "Selon les données de l'Université de Californie au 30 juin 2026, un fonds Sequoia de 2020 vaut 3,84 $ par dollar investi, soit 38,3 % par an après frais. Le fonds GGV VII de 2019 n'est qu'à 1,02 $. L'écart entre fonds est très grand, et ces chiffres peuvent encore bouger.",
+    "University of California data as of June 30, 2026 puts a 2020 Sequoia fund at $3.84 per dollar invested, or 38.3% a year after fees. The 2019 GGV VII fund stands at just $1.02. The gap between funds is very wide, and these figures can still move."
+   ],
+   "o": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+   "pl": "fundara"
+  },
+  {
+   "c": "fonds",
+   "d": "2026-12-17",
+   "a": 180,
+   "t": [
+    "Cogito Capital boucle son deuxième fonds à 180 M€",
+    "Cogito Capital closes its second fund at €180M"
+   ],
+   "s": [
+    "Ce fonds de croissance, basé à Varsovie et New York, dépasse son objectif de 125 M€ et son plafond initial de 150 M€. Le FEI, la BERD et l'IFC figurent parmi les LPs : les institutions publiques comptent beaucoup dans les fonds européens.",
+    "This growth fund, based in Warsaw and New York, beats its €125M target and its initial €150M hard cap. The EIF, EBRD and IFC are among the LPs: public institutions matter a lot in European funds."
+   ],
+   "o": "Cogito Capital",
+   "u": "https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/",
+   "pl": "fundara"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-15",
+   "a": 229,
+   "t": [
+    "Mistral emprunte 229 M€ avec une garantie de Bpifrance",
+    "Mistral borrows €229M with a Bpifrance guarantee"
+   ],
+   "s": [
+    "Ce prêt bancaire finance des capacités de calcul aux Ulis, en Essonne. Une garantie publique de 114,5 M€ réduit le risque des banques. C'est de la dette, pas une levée en capital : aucune nouvelle action n'est émise.",
+    "This bank loan funds computing capacity in Les Ulis, south of Paris. A €114.5M public guarantee lowers the banks' risk. This is debt, not an equity round: no new shares are issued."
+   ],
+   "o": "Maddyness",
+   "u": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
+   "pl": "dilutia"
+  },
+  {
+   "c": "fonds",
+   "d": "2026-12-15",
+   "a": 0,
+   "t": [
+    "Sequoia préparerait un fonds dédié à ses actions Stripe",
+    "Sequoia reportedly raising a fund just for its Stripe shares"
+   ],
+   "s": [
+    "Selon Axios, cité par TechCrunch, ce fonds de plusieurs milliards de dollars valorise Stripe à 159 Md$. Il permet aux LPs qui le veulent de vendre leur part. C'est une façon de rendre de l'argent aux LPs sans attendre une entrée en bourse.",
+    "According to Axios, cited by TechCrunch, this multi-billion-dollar fund values Stripe at $159B. It lets LPs who want to sell their share do so. It is a way to return money to LPs without waiting for an IPO."
+   ],
+   "o": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+   "pl": "liquida"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-10",
+   "a": 78,
+   "t": [
+    "Lemlist valorisée 270 M$ après une opération secondaire de 90 M$",
+    "Lemlist valued at $270M after a $90M secondary deal"
+   ],
+   "s": [
+    "Noteus Partners entre au capital de la startup française et mène l'opération, complétée par un financement bancaire. C'est une opération secondaire : l'argent va aux actionnaires qui vendent, pas à l'entreprise.",
+    "Noteus Partners becomes a shareholder of the French startup and leads the deal, topped up with bank financing. This is a secondary deal: the money goes to the selling shareholders, not to the company."
+   ],
+   "o": "Maddyness",
+   "u": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/",
+   "pl": "liquida"
+  },
+  {
+   "c": "fonds",
+   "d": "2026-12-10",
+   "a": 320,
+   "t": [
+    "Bullhound Capital réunit 320 M€ pour son septième fonds",
+    "Bullhound Capital raises €320M for its seventh fund"
+   ],
+   "s": [
+    "Le fonds vise 400 M€ au total et investira dans des sociétés en croissance, notamment en IA, quantique et robotique. La British Business Bank et le SNCI luxembourgeois font partie des LPs : l'argent public pèse dans les fonds européens.",
+    "The fund targets €400M in total and will back growth-stage companies, notably in AI, quantum and robotics. The British Business Bank and Luxembourg's SNCI are among the LPs: public money matters in European funds."
+   ],
+   "o": "Tech.eu",
+   "u": "https://tech.eu/2026/12/10/bullhound-capital-raises-320m-for-new-fund/",
+   "pl": "fundara"
+  },
+  {
+   "c": "exit",
+   "d": "2026-12-10",
+   "a": 100,
+   "t": [
+    "La Poste autrichienne rachète 90 % de Seven Senders",
+    "Austrian Post buys 90% of Seven Senders"
+   ],
+   "s": [
+    "La Poste autrichienne paie environ 100 M€ pour 90 % de cette plateforme berlinoise de livraison. Les deux fondateurs gardent 10 % et restent à la direction. La finalisation est attendue au premier trimestre 2027.",
+    "Austrian Post pays about €100M for 90% of the Berlin shipping platform. The two founders keep 10% and stay on as managers. Closing is expected in the first quarter of 2027."
+   ],
+   "o": "Trending Topics",
+   "u": "https://www.trendingtopics.eu/post-seven-senders-100-million-euros/",
+   "pl": "liquida"
+  }
+ ]
+}
