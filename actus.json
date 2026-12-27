@@ -19,6 +19,54 @@
    "pl": "valora"
   },
   {
+   "c": "prix",
+   "d": "2026-12-23",
+   "a": 0,
+   "t": [
+    "Paris Business Angels : Airpanel gagne la première Innovation Pitch Night",
+    "Paris Business Angels: Airpanel wins the first Innovation Pitch Night"
+   ],
+   "s": [
+    "Dix startups ont présenté leur projet en novembre ; Neurathletics et Zylio sont aussi primées. Le réseau reçoit environ 2 000 dossiers par an et en finance une dizaine : la sélection est très forte, et l'équipe est le premier critère.",
+    "Ten startups pitched in November; Neurathletics and Zylio also won awards. The network receives about 2,000 applications a year and funds around ten: selection is very tough, and the team is the first criterion."
+   ],
+   "o": "Maddyness",
+   "u": "https://www.maddyness.com/2026/12/23/innovation-pitch-night-paris-business-angels/",
+   "pl": "sourcia"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-23",
+   "a": 6.7,
+   "t": [
+    "BionIT Labs lève 6,7 M€ pour ses mains bioniques",
+    "BionIT Labs raises €6.7M for its bionic hands"
+   ],
+   "s": [
+    "La startup italienne veut adapter sa main bionique aux robots humanoïdes. CDP Venture Capital participe. Selon la presse, l'opération passe par un SAFE convertible : l'argent arrive maintenant, les actions sont émises plus tard.",
+    "The Italian startup wants to adapt its bionic hand to humanoid robots. CDP Venture Capital is taking part. Press reports say the deal uses a convertible SAFE: the money comes in now, the shares are issued later."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+   "pl": "dilutia"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-23",
+   "a": 4.5,
+   "t": [
+    "La Catalogne va entrer au capital de Qilimanjaro Quantum Tech",
+    "Catalonia to become a shareholder in Qilimanjaro Quantum Tech"
+   ],
+   "s": [
+    "Selon la presse espagnole, l'organisme public Avançsa va convertir en actions un prêt participatif de 4,5 M€ à cette startup quantique de Barcelone. Une dette devient du capital : les autres actionnaires sont dilués.",
+    "Spanish press reports say public body Avançsa will convert a €4.5M participating loan to this Barcelona quantum startup into shares. Debt becomes equity: the other shareholders are diluted."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
+   "pl": "dilutia"
+  },
+  {
    "c": "exit",
    "d": "2026-12-23",
    "a": 0,
@@ -49,6 +97,22 @@
    "o": "IBS Intelligence",
    "u": "https://ibsintelligence.com/ibsi-news/kintai-secures-e250m-facility-from-pollen-street-to-expand-sme-lending/",
    "pl": "gradia"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-22",
+   "a": 2.6,
+   "t": [
+    "Petrichor lève 2,6 M€ en pré-amorçage à Belgrade",
+    "Belgrade's Petrichor raises €2.6M pre-seed"
+   ],
+   "s": [
+    "LAUNCHub Ventures et Day One Capital mènent ensemble ce tour. La startup d'IA pour équipes commerciales dit avoir atteint 300 000 $ de revenus annuels récurrents (ARR) en neuf semaines. Ce chiffre vient de l'entreprise : à vérifier en due diligence.",
+    "LAUNCHub Ventures and Day One Capital co-lead this round. The startup, which builds AI for sales teams, says it reached $300,000 in annual recurring revenue (ARR) in nine weeks. The figure comes from the company: one to check in due diligence."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+   "pl": "metrika"
   },
   {
    "c": "deal",
@@ -97,6 +161,22 @@
    "o": "WOWTALE",
    "u": "https://en.wowtale.net/2026/12/25/236667/",
    "pl": "valora"
+  },
+  {
+   "c": "fonds",
+   "d": "2026-12-21",
+   "a": 0,
+   "t": [
+    "Les VC vont plus vite et prennent de plus petites parts",
+    "VCs move faster and take smaller stakes"
+   ],
+   "s": [
+    "Une enquête menée auprès de 1 234 investisseurs compare le métier à celui d'il y a dix ans. La part visée au capital passe de 23 % à 13 % en moyenne, la due diligence de 118 à 70 heures, et le délai pour conclure de 83 à 55 jours.",
+    "A survey of 1,234 investors compares the job with ten years ago. The average target stake falls from 23% to 13%, due diligence from 118 to 70 hours, and the time to close a deal from 83 to 55 days."
+   ],
+   "o": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "pl": "sourcia"
   },
   {
    "c": "deal",
@@ -209,6 +289,22 @@
    "o": "TechCrunch",
    "u": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
    "pl": "liquida"
+  },
+  {
+   "c": "fonds",
+   "d": "2026-12-14",
+   "a": 150,
+   "t": [
+    "Kibo Ventures boucle son quatrième fonds à 150 M€",
+    "Kibo Ventures closes its fourth fund at €150M"
+   ],
+   "s": [
+    "C'est le plus gros fonds de ce VC madrilène, avec BBVA, le Fonds européen d'investissement et le programme public CDTI Innvierte parmi les LPs. Il investit 2 à 6 M€ par ticket. Environ 20 % du fonds est déjà investi : un VC peut investir avant la clôture finale.",
+    "This is the Madrid VC's largest fund, with BBVA, the European Investment Fund and public programme CDTI Innvierte among its LPs. It invests €2M to €6M per ticket. About 20% is already invested: a VC can invest before the final close."
+   ],
+   "o": "Tech.eu",
+   "u": "https://tech.eu/2026/12/14/theker-backer-kibo-ventures-closes-eur150m-fund/",
+   "pl": "fundara"
   },
   {
    "c": "deal",
