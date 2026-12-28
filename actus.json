@@ -1,7 +1,23 @@
 {
  "v": 1,
- "at": "2026-12-27",
+ "at": "2026-12-28",
  "items": [
+  {
+   "c": "prix",
+   "d": "2026-12-27",
+   "a": 0,
+   "t": [
+    "Startup Battlefield : Intero Biosystems gagne l'édition 2026 de TechCrunch",
+    "Startup Battlefield: Intero Biosystems wins TechCrunch's 2026 contest"
+   ],
+   "s": [
+    "TechCrunch présente 38 startups de santé retenues pour son concours, gagné en 2026 par Intero Biosystems. Des milliers de candidats, 200 retenus, 20 finalistes et 100 000 $ pour le gagnant. Ces listes sont une bonne source pour repérer des startups.",
+    "TechCrunch presents 38 health startups selected for its contest, won in 2026 by Intero Biosystems. Thousands apply, 200 are selected, 20 reach the final and the winner gets $100,000. Such lists are a good source for spotting startups."
+   ],
+   "o": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+   "pl": "sourcia"
+  },
   {
    "c": "deal",
    "d": "2026-12-25",
@@ -17,6 +33,22 @@
    "o": "TechCrunch",
    "u": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
    "pl": "valora"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-23",
+   "a": 0,
+   "t": [
+    "Isomorphic Labs en tête des plus grosses levées européennes de 2026",
+    "Isomorphic Labs tops Europe's largest equity rounds of 2026"
+   ],
+   "s": [
+    "Sifted classe les 20 plus grosses levées en capital de l'année en Europe. La première est la série C d'Isomorphic Labs, en novembre : 5 Md$, soit environ 4,6 Md€. Quelques tours géants pèsent lourd dans les totaux annuels.",
+    "Sifted ranks Europe's 20 largest equity rounds of the year. First is Isomorphic Labs' Series C in November: $5B, or about €4.6B. A few giant rounds weigh heavily in the yearly totals."
+   ],
+   "o": "Sifted",
+   "u": "https://sifted.eu/articles/europe-20-largest-equity-deals-2026",
+   "pl": "gradia"
   },
   {
    "c": "prix",
@@ -101,6 +133,22 @@
   {
    "c": "deal",
    "d": "2026-12-22",
+   "a": 3,
+   "t": [
+    "OASYS NOW lève 3 M€ en amorçage pour les données hospitalières",
+    "OASYS NOW raises €3M seed for hospital data"
+   ],
+   "s": [
+    "Royalis Investments et InnovationQuarter Capital mènent le tour de cette startup néerlandaise. General Catalyst, déjà actionnaire, réinvestit : il l'avait financée après sa victoire au concours Slush 100 en 2024. Un concours peut ouvrir la porte d'un grand fonds.",
+    "Royalis Investments and InnovationQuarter Capital lead this Dutch startup's round. Existing shareholder General Catalyst invests again: it first backed the company after its Slush 100 contest win in 2024. A contest can open the door to a major fund."
+   ],
+   "o": "Tech.eu",
+   "u": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/",
+   "pl": "sourcia"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-22",
    "a": 2.6,
    "t": [
     "Petrichor lève 2,6 M€ en pré-amorçage à Belgrade",
@@ -161,6 +209,38 @@
    "o": "WOWTALE",
    "u": "https://en.wowtale.net/2026/12/25/236667/",
    "pl": "valora"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-21",
+   "a": 5.5,
+   "t": [
+    "Clean Slate Clinic lève 4,8 M£ en série A",
+    "Clean Slate Clinic raises £4.8M Series A"
+   ],
+   "s": [
+    "Giant Leap, Rubio Impact Ventures et No Brand Holdings mènent le tour de cette clinique en ligne de sevrage de l'alcool. Une subvention publique britannique de 2,03 M£ s'y ajoute. Une subvention ne donne pas d'actions : elle ne dilue personne.",
+    "Giant Leap, Rubio Impact Ventures and No Brand Holdings lead the round for this online alcohol withdrawal clinic. A £2.03M UK public grant comes on top. A grant gives no shares in return: it dilutes nobody."
+   ],
+   "o": "Tech.eu",
+   "u": "https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/",
+   "pl": "dilutia"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-21",
+   "a": 0,
+   "t": [
+    "La French Tech a levé 12,1 Md€ en 2026, selon FrenchWeb",
+    "French startups raised €12.1B in 2026, FrenchWeb counts"
+   ],
+   "s": [
+    "Ce décompte s'arrête à la mi-décembre. Mistral AI (3 Md€) et AMI Labs (936 M€) pèsent à elles deux 32,5 % du total. Les chiffres varient selon les sources : il faut toujours regarder la méthode de calcul et la concentration.",
+    "This count stops in mid-December. Mistral AI (€3B) and AMI Labs (€936M) together make up 32.5% of the total. Figures vary between sources: always check the counting method and the concentration."
+   ],
+   "o": "FrenchWeb",
+   "u": "https://www.frenchweb.fr/figures/32-5-des-fonds-leves-par-la-french-tech-en-2026-vont-a-mistral-ai-et-ami-labs/0597c957-48d2-4a16-a56d-c78b053878c6",
+   "pl": "mosaika"
   },
   {
    "c": "fonds",
@@ -225,6 +305,22 @@
    "o": "Trending Topics",
    "u": "https://www.trendingtopics.eu/earendil-funding-25-million-dollars/",
    "pl": "sourcia"
+  },
+  {
+   "c": "exit",
+   "d": "2026-12-18",
+   "a": 50,
+   "t": [
+    "L'australien EOS va racheter la startup de défense ATS pour 50 M€",
+    "Australia's EOS to buy defence startup ATS for €50M"
+   ],
+   "s": [
+    "ATS, fondée à Munich en 2024, développe des logiciels autonomes contre les drones. Selon la presse, environ 37 M€ seront payés en actions EOS et 13 M€ en liquide. Être payé en actions, c'est rester exposé au cours de l'acheteur. Finalisation prévue au premier semestre 2027.",
+    "ATS, founded in Munich in 2024, builds autonomous counter-drone software. Press reports say about €37M will be paid in EOS shares and €13M in cash. Being paid in shares means staying exposed to the buyer's share price. Closing is expected in the first half of 2027."
+   ],
+   "o": "Addleshaw Goddard",
+   "u": "https://www.addleshawgoddard.com/en/news/2026/ag-advises-electro-optic-systems-50-million-acquisition-german-defence-technology-company-ats/",
+   "pl": "liquida"
   },
   {
    "c": "fonds",
