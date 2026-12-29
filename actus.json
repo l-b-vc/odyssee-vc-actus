@@ -1,7 +1,23 @@
 {
  "v": 1,
- "at": "2026-12-28",
+ "at": "2026-12-29",
  "items": [
+  {
+   "c": "deal",
+   "d": "2026-12-28",
+   "a": 348.5,
+   "t": [
+    "Tech européenne : 348,5 M€ la semaine dernière, surtout de la dette",
+    "European tech: €348.5M last week, most of it debt"
+   ],
+   "s": [
+    "Tech.eu recense plus de 20 opérations de financement et plus de 5 rachats ou annonces liées. À elle seule, la ligne de crédit de Kintai (250 M€ au maximum) pèse plus de 70 % du total. Avant de comparer deux semaines, il faut séparer la dette du capital.",
+    "Tech.eu tracked more than 20 funding deals and over 5 acquisitions or related stories. Kintai's credit facility alone (up to €250M) makes up over 70% of the total. Before comparing two weeks, separate debt from equity."
+   ],
+   "o": "Tech.eu",
+   "u": "https://tech.eu/2026/12/28/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/",
+   "pl": "gradia"
+  },
   {
    "c": "prix",
    "d": "2026-12-27",
@@ -339,6 +355,22 @@
    "pl": "fundara"
   },
   {
+   "c": "exit",
+   "d": "2026-12-17",
+   "a": 0,
+   "t": [
+    "team.blue prend la majorité d'OtterlyAI, startup sans VC",
+    "team.blue takes a majority stake in OtterlyAI, a startup without VC"
+   ],
+   "s": [
+    "Le groupe européen d'hébergement web entre au capital de cette startup autrichienne, qui suit la visibilité des marques dans les réponses des IA. Le prix n'est pas communiqué. Les trois fondateurs gardent une part et restent aux commandes. Une sortie est possible sans avoir levé de fonds.",
+    "The European web hosting group buys into this Austrian startup, which tracks how visible brands are in AI answers. The price is undisclosed. The three founders keep a stake and stay in charge. An exit is possible without ever raising venture capital."
+   ],
+   "o": "The Next Web",
+   "u": "https://thenextweb.com/news/team-blue-otterlyai-ai-search-acquisition",
+   "pl": "liquida"
+  },
+  {
    "c": "fonds",
    "d": "2026-12-17",
    "a": 180,
@@ -353,6 +385,22 @@
    "o": "Cogito Capital",
    "u": "https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/",
    "pl": "fundara"
+  },
+  {
+   "c": "exit",
+   "d": "2026-12-16",
+   "a": 1400,
+   "t": [
+    "AppLovin veut racheter Criteo pour environ 1,5 Md$",
+    "AppLovin wants to buy Criteo for about $1.5B"
+   ],
+   "s": [
+    "L'américain AppLovin fait une offre ferme de 27,50 $ par action, en numéraire, pour cette ancienne pépite de la French Tech fondée en 2005 et cotée au Nasdaq. L'opération pourrait être finalisée d'ici mi-2027. Une offre ferme n'est pas encore une vente conclue.",
+    "US company AppLovin makes a firm cash offer of $27.50 per share for this former French Tech star, founded in 2005 and listed on Nasdaq. The deal could close by mid-2027. A firm offer is not yet a completed sale."
+   ],
+   "o": "Maddyness",
+   "u": "https://www.maddyness.com/2026/12/16/lex-fleuron-de-la-french-tech-criteo-va-se-faire-racheter-pour-15-milliard-de-dollars/",
+   "pl": "liquida"
   },
   {
    "c": "deal",
@@ -433,22 +481,6 @@
    "o": "Tech.eu",
    "u": "https://tech.eu/2026/12/10/bullhound-capital-raises-320m-for-new-fund/",
    "pl": "fundara"
-  },
-  {
-   "c": "exit",
-   "d": "2026-12-10",
-   "a": 100,
-   "t": [
-    "La Poste autrichienne rachète 90 % de Seven Senders",
-    "Austrian Post buys 90% of Seven Senders"
-   ],
-   "s": [
-    "La Poste autrichienne paie environ 100 M€ pour 90 % de cette plateforme berlinoise de livraison. Les deux fondateurs gardent 10 % et restent à la direction. La finalisation est attendue au premier trimestre 2027.",
-    "Austrian Post pays about €100M for 90% of the Berlin shipping platform. The two founders keep 10% and stay on as managers. Closing is expected in the first quarter of 2027."
-   ],
-   "o": "Trending Topics",
-   "u": "https://www.trendingtopics.eu/post-seven-senders-100-million-euros/",
-   "pl": "liquida"
   }
  ]
 }
