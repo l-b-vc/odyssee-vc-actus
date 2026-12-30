@@ -1,7 +1,103 @@
 {
  "v": 1,
- "at": "2026-12-29",
+ "at": "2026-12-30",
  "items": [
+  {
+   "c": "exit",
+   "d": "2026-12-29",
+   "a": 0,
+   "t": [
+    "Otrium va changer d'actionnaire majoritaire",
+    "Otrium is set to get a new majority owner"
+   ],
+   "s": [
+    "Un groupe d'entrepreneurs et de family offices, mené par Martijn Hagman et le fondateur Milan Daniels, va prendre la majorité de cet outlet de mode en ligne d'Amsterdam. Le prix n'est pas communiqué. Index Ventures, BOND, Eight Roads et Kering restent actionnaires : un changement de contrôle n'est pas toujours une sortie pour les VC.",
+    "A group of entrepreneurs and family offices, led by Martijn Hagman and founder Milan Daniels, will take a majority stake in this Amsterdam online fashion outlet. The price is undisclosed. Index Ventures, BOND, Eight Roads and Kering remain shareholders: a change of control is not always an exit for VCs."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority-stake-in-amsterdams-otrium/",
+   "pl": "liquida"
+  },
+  {
+   "c": "fonds",
+   "d": "2026-12-29",
+   "a": 257,
+   "t": [
+    "Future Ventures boucle son cinquième fonds à 275 M$",
+    "Future Ventures closes its fifth fund at $275M"
+   ],
+   "s": [
+    "Le fonds américain de Steve Jurvetson et Maryanna Saenko dit avoir réduit la part de la plupart des LPs, car la demande dépassait l'offre. Plus de 90 % des LPs sont les mêmes d'un fonds à l'autre. L'essentiel des gains vient de SpaceX : une seule société peut faire la performance d'un fonds.",
+    "The US firm of Steve Jurvetson and Maryanna Saenko says it cut back most LPs' allocations because demand exceeded supply. More than 90% of LPs are the same from fund to fund. Most of the gains come from SpaceX: a single company can make a fund's performance."
+   ],
+   "o": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+   "pl": "fundara"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-29",
+   "a": 0.3,
+   "t": [
+    "Ray Systems obtient 250 000 £ via un SAFE",
+    "Ray Systems secures £250,000 through a SAFE"
+   ],
+   "s": [
+    "SEED Innovations investit dans cette startup britannique de drones sous-marins, dans un tour visant 2 M£ mené par Twelve Below et blisce. Le SAFE doit se convertir en actions au prochain tour, avec 20 % de décote et un plafond de valorisation non communiqué. Un bon exemple des clauses d'un SAFE.",
+    "SEED Innovations invests in this UK underwater drone startup, in a round targeting £2M led by Twelve Below and blisce. The SAFE should convert into shares at the next round, with a 20% discount and an undisclosed valuation cap. A good example of SAFE terms."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+   "pl": "termina"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-29",
+   "a": 4.6,
+   "t": [
+    "MotorK émet 4,6 M€ d'actions pour débloquer un prêt",
+    "MotorK issues €4.6M in shares to unlock a loan"
+   ],
+   "s": [
+    "Cet éditeur de logiciels pour concessions automobiles, coté à Amsterdam, vend ses nouvelles actions 1 € pièce, environ 53 % sous le cours du 23 décembre. Il remplit ainsi une condition pour toucher 10 M€ de la BEI. Plus le prix d'émission est bas, plus les anciens actionnaires sont dilués.",
+    "This maker of software for car dealers, listed in Amsterdam, sells its new shares at €1 each, about 53% below the December 23 price. This meets a condition to receive €10M from the EIB. The lower the issue price, the more existing shareholders are diluted."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+   "pl": "dilutia"
+  },
+  {
+   "c": "exit",
+   "d": "2026-12-29",
+   "a": 0,
+   "t": [
+    "Indra va racheter les actifs technologiques de Graphext",
+    "Indra to buy Graphext's technology assets"
+   ],
+   "s": [
+    "IndraMind, filiale d'IA du groupe espagnol Indra, reprend quatre logiciels de cette startup madrilène d'analyse de données, qui avait levé plus de 7 M€. Le prix n'est pas communiqué. C'est un rachat d'actifs : l'acheteur prend les produits et la propriété intellectuelle, pas la société entière.",
+    "IndraMind, the AI arm of Spain's Indra group, takes over four software products from this Madrid data analysis startup, which had raised over €7M. The price is undisclosed. This is an asset deal: the buyer takes the products and intellectual property, not the whole company."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/",
+   "pl": "liquida"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-29",
+   "a": 780,
+   "t": [
+    "Robbyant lève 6 milliards de yuans en série A",
+    "Robbyant raises 6 billion yuan in Series A"
+   ],
+   "s": [
+    "Cette société chinoise d'IA pour robots, fondée par Ant Group, lève environ 840 M$ auprès de plus de 20 investisseurs, sans les nommer. Selon des sources de Reuters, elle vaudrait plus de 20 milliards de yuans ; la société ne donne pas ce chiffre. Une série A n'a pas de taille fixe.",
+    "This Chinese robot AI company, founded by Ant Group, raises about $840M from more than 20 investors, without naming them. Reuters sources say it is worth over 20 billion yuan; the company has not disclosed a figure. A Series A has no fixed size."
+   ],
+   "o": "The Star",
+   "u": "https://www.thestar.com.my/tech/tech-news/2026/12/29/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round",
+   "pl": "gradia"
+  },
   {
    "c": "deal",
    "d": "2026-12-28",
@@ -384,102 +480,6 @@
    ],
    "o": "Cogito Capital",
    "u": "https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/",
-   "pl": "fundara"
-  },
-  {
-   "c": "exit",
-   "d": "2026-12-16",
-   "a": 1400,
-   "t": [
-    "AppLovin veut racheter Criteo pour environ 1,5 Md$",
-    "AppLovin wants to buy Criteo for about $1.5B"
-   ],
-   "s": [
-    "L'américain AppLovin fait une offre ferme de 27,50 $ par action, en numéraire, pour cette ancienne pépite de la French Tech fondée en 2005 et cotée au Nasdaq. L'opération pourrait être finalisée d'ici mi-2027. Une offre ferme n'est pas encore une vente conclue.",
-    "US company AppLovin makes a firm cash offer of $27.50 per share for this former French Tech star, founded in 2005 and listed on Nasdaq. The deal could close by mid-2027. A firm offer is not yet a completed sale."
-   ],
-   "o": "Maddyness",
-   "u": "https://www.maddyness.com/2026/12/16/lex-fleuron-de-la-french-tech-criteo-va-se-faire-racheter-pour-15-milliard-de-dollars/",
-   "pl": "liquida"
-  },
-  {
-   "c": "deal",
-   "d": "2026-12-15",
-   "a": 229,
-   "t": [
-    "Mistral emprunte 229 M€ avec une garantie de Bpifrance",
-    "Mistral borrows €229M with a Bpifrance guarantee"
-   ],
-   "s": [
-    "Ce prêt bancaire finance des capacités de calcul aux Ulis, en Essonne. Une garantie publique de 114,5 M€ réduit le risque des banques. C'est de la dette, pas une levée en capital : aucune nouvelle action n'est émise.",
-    "This bank loan funds computing capacity in Les Ulis, south of Paris. A €114.5M public guarantee lowers the banks' risk. This is debt, not an equity round: no new shares are issued."
-   ],
-   "o": "Maddyness",
-   "u": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
-   "pl": "dilutia"
-  },
-  {
-   "c": "fonds",
-   "d": "2026-12-15",
-   "a": 0,
-   "t": [
-    "Sequoia préparerait un fonds dédié à ses actions Stripe",
-    "Sequoia reportedly raising a fund just for its Stripe shares"
-   ],
-   "s": [
-    "Selon Axios, cité par TechCrunch, ce fonds de plusieurs milliards de dollars valorise Stripe à 159 Md$. Il permet aux LPs qui le veulent de vendre leur part. C'est une façon de rendre de l'argent aux LPs sans attendre une entrée en bourse.",
-    "According to Axios, cited by TechCrunch, this multi-billion-dollar fund values Stripe at $159B. It lets LPs who want to sell their share do so. It is a way to return money to LPs without waiting for an IPO."
-   ],
-   "o": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-   "pl": "liquida"
-  },
-  {
-   "c": "fonds",
-   "d": "2026-12-14",
-   "a": 150,
-   "t": [
-    "Kibo Ventures boucle son quatrième fonds à 150 M€",
-    "Kibo Ventures closes its fourth fund at €150M"
-   ],
-   "s": [
-    "C'est le plus gros fonds de ce VC madrilène, avec BBVA, le Fonds européen d'investissement et le programme public CDTI Innvierte parmi les LPs. Il investit 2 à 6 M€ par ticket. Environ 20 % du fonds est déjà investi : un VC peut investir avant la clôture finale.",
-    "This is the Madrid VC's largest fund, with BBVA, the European Investment Fund and public programme CDTI Innvierte among its LPs. It invests €2M to €6M per ticket. About 20% is already invested: a VC can invest before the final close."
-   ],
-   "o": "Tech.eu",
-   "u": "https://tech.eu/2026/12/14/theker-backer-kibo-ventures-closes-eur150m-fund/",
-   "pl": "fundara"
-  },
-  {
-   "c": "deal",
-   "d": "2026-12-10",
-   "a": 78,
-   "t": [
-    "Lemlist valorisée 270 M$ après une opération secondaire de 90 M$",
-    "Lemlist valued at $270M after a $90M secondary deal"
-   ],
-   "s": [
-    "Noteus Partners entre au capital de la startup française et mène l'opération, complétée par un financement bancaire. C'est une opération secondaire : l'argent va aux actionnaires qui vendent, pas à l'entreprise.",
-    "Noteus Partners becomes a shareholder of the French startup and leads the deal, topped up with bank financing. This is a secondary deal: the money goes to the selling shareholders, not to the company."
-   ],
-   "o": "Maddyness",
-   "u": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/",
-   "pl": "liquida"
-  },
-  {
-   "c": "fonds",
-   "d": "2026-12-10",
-   "a": 320,
-   "t": [
-    "Bullhound Capital réunit 320 M€ pour son septième fonds",
-    "Bullhound Capital raises €320M for its seventh fund"
-   ],
-   "s": [
-    "Le fonds vise 400 M€ au total et investira dans des sociétés en croissance, notamment en IA, quantique et robotique. La British Business Bank et le SNCI luxembourgeois font partie des LPs : l'argent public pèse dans les fonds européens.",
-    "The fund targets €400M in total and will back growth-stage companies, notably in AI, quantum and robotics. The British Business Bank and Luxembourg's SNCI are among the LPs: public money matters in European funds."
-   ],
-   "o": "Tech.eu",
-   "u": "https://tech.eu/2026/12/10/bullhound-capital-raises-320m-for-new-fund/",
    "pl": "fundara"
   }
  ]
