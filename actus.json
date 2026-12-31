@@ -1,7 +1,103 @@
 {
  "v": 1,
- "at": "2026-12-30",
+ "at": "2026-12-31",
  "items": [
+  {
+   "c": "deal",
+   "d": "2026-12-31",
+   "a": 4.1,
+   "t": [
+    "Implanet obtient 4,1 M€ de dette, sans dilution",
+    "Implanet secures €4.1M in debt, with no dilution"
+   ],
+   "s": [
+    "Ce fabricant français d'implants pour la colonne vertébrale obtient un prêt de 2,7 M€ de China Merchants Bank et une avance de 1,4 M€ de Sanyou. Les deux sont à rembourser au bout de 12 mois. Aucune action n'est émise, mais la dette a un prix : des droits de propriété industrielle servent de garantie.",
+    "This French maker of spine implants gets a €2.7M loan from China Merchants Bank and a €1.4M advance from Sanyou. Both are due after 12 months. No shares are issued, but debt has a price: industrial property rights are pledged as security."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-million-for-working-capital-and-international-expansion/",
+   "pl": "dilutia"
+  },
+  {
+   "c": "fonds",
+   "d": "2026-12-30",
+   "a": 120,
+   "t": [
+    "Orbit Capital boucle son fonds de dette à 120 M€",
+    "Orbit Capital closes its debt fund at €120M"
+   ],
+   "s": [
+    "Ce fonds de Prague prête de 3 à 15 M€ à des startups déjà passées par la série A. Il dépasse son objectif de 100 M€ et atteint son plafond (hard cap). Le FEI est un LP important. Un fonds se lève souvent en plusieurs closings : ici 70 M€ en 2025, puis 107 M€ et 120 M€ en 2026.",
+    "This Prague fund lends €3M to €15M to startups that are past Series A. It beats its €100M target and reaches its hard cap. The EIF is a major LP. A fund is often raised in several closings: here €70M in 2025, then €107M and €120M in 2026."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/",
+   "pl": "fundara"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-30",
+   "a": 33,
+   "t": [
+    "Rerun lèverait 33 M€ et triplerait presque sa valorisation",
+    "Rerun reportedly raises €33M, nearly tripling its valuation"
+   ],
+   "s": [
+    "Selon le média suédois Breakit, cette startup de Stockholm, spécialisée dans les données pour robots, serait valorisée 151 M€. Spark Capital serait un investisseur majeur. EU-Startups a vu la demande d'augmentation de capital au registre, mais n'a pas pu confirmer les montants. Les registres publics aident à repérer un tour.",
+    "According to Swedish outlet Breakit, this Stockholm startup, which builds data tools for robots, is valued at €151M. Spark Capital is said to be a major investor. EU-Startups saw the capital increase filing but could not confirm the amounts. Public registers can help spot a round."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
+   "pl": "valora"
+  },
+  {
+   "c": "exit",
+   "d": "2026-12-30",
+   "a": 0,
+   "t": [
+    "KSB rachète la totalité de la startup d'IA ai-omatic",
+    "KSB buys all of AI startup ai-omatic"
+   ],
+   "s": [
+    "Le fabricant allemand de pompes était entré au capital début 2024, puis monté à 47 % en avril 2026. Il détient maintenant 100 % de cette startup de Hambourg, spécialisée dans la maintenance prédictive. Le prix n'est pas indiqué. Un industriel peut investir d'abord, puis racheter : c'est une voie de sortie.",
+    "The German pump maker first invested in early 2024, then raised its stake to 47% in April 2026. It now owns 100% of this Hamburg predictive maintenance startup. No price is given. An industrial group can invest first and buy later: that is one exit route."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/",
+   "pl": "liquida"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-30",
+   "a": 2.4,
+   "t": [
+    "Space Factory lève 2,4 M€, surtout auprès d'un actionnaire existant",
+    "Space Factory raises €2.4M, mostly from an existing shareholder"
+   ],
+   "s": [
+    "Graded Holding, déjà actionnaire, apporte 2,2 M€ à cette société spatiale de Naples ; EPM entre au capital avec 200 000 €. La société annonce 10 M€ de commandes. Quand un tour vient surtout d'un investisseur déjà présent, il faut se demander qui, à l'extérieur, a validé le prix.",
+    "Existing shareholder Graded Holding puts €2.2M into this Naples space company; EPM joins with €200,000. The company reports €10M in orders. When a round comes mostly from an existing investor, ask who outside the company has validated the price."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/",
+   "pl": "sourcia"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-30",
+   "a": 1.14,
+   "t": [
+    "HYTING reçoit 1,14 M€ de subvention européenne",
+    "HYTING receives a €1.14M EU grant"
+   ],
+   "s": [
+    "Cette startup allemande développe un chauffage industriel à l'hydrogène, sans flamme. L'argent vient du fonds régional européen FEDER et couvre une partie d'un programme de 2,93 M€. Une subvention ne dilue pas les actionnaires, mais elle ne finance ici qu'une part du projet.",
+    "This German startup develops flameless hydrogen heating for industry. The money comes from the EU's regional fund, the ERDF, and covers part of a €2.93M programme. A grant does not dilute shareholders, but here it funds only part of the project."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/germanys-hyting-secures-e1-14-million-eu-grant-to-bring-flameless-hydrogen-heating-to-factories/",
+   "pl": "dilutia"
+  },
   {
    "c": "exit",
    "d": "2026-12-29",
@@ -385,102 +481,6 @@
    "o": "Tech.eu",
    "u": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
    "pl": "gradia"
-  },
-  {
-   "c": "exit",
-   "d": "2026-12-21",
-   "a": 30,
-   "t": [
-    "Wolters Kluwer rachète Zeno pour 30 M€ au maximum",
-    "Wolters Kluwer buys Zeno for up to €30M"
-   ],
-   "s": [
-    "Le groupe néerlandais rachète cette startup d'IA juridique de Rotterdam. Il paie 20 M€ tout de suite ; le reste dépend d'objectifs de performance. C'est un complément de prix (earn-out) : le montant annoncé est un plafond.",
-    "The Dutch group buys this Rotterdam legal AI startup. It pays €20M upfront; the rest depends on performance targets. This is an earn-out: the headline price is a maximum."
-   ],
-   "o": "EU-Startups",
-   "u": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/",
-   "pl": "liquida"
-  },
-  {
-   "c": "deal",
-   "d": "2026-12-21",
-   "a": 23,
-   "t": [
-    "Earendil lève 25 M$ en amorçage pour ses agents IA",
-    "Earendil raises $25M seed for its AI agents"
-   ],
-   "s": [
-    "La startup viennoise, qui développe un outil open source pour agents IA, lève 25 M$. Le tour est mené par Union Square Ventures, Accel et Balderton Capital. Le directeur général est un ancien investisseur de Balderton : le réseau compte dans le sourcing.",
-    "The Vienna startup, which builds an open-source tool for AI agents, raises $25M. The round is led by Union Square Ventures, Accel and Balderton Capital. The CEO is a former Balderton investor: networks matter in sourcing."
-   ],
-   "o": "Trending Topics",
-   "u": "https://www.trendingtopics.eu/earendil-funding-25-million-dollars/",
-   "pl": "sourcia"
-  },
-  {
-   "c": "exit",
-   "d": "2026-12-18",
-   "a": 50,
-   "t": [
-    "L'australien EOS va racheter la startup de défense ATS pour 50 M€",
-    "Australia's EOS to buy defence startup ATS for €50M"
-   ],
-   "s": [
-    "ATS, fondée à Munich en 2024, développe des logiciels autonomes contre les drones. Selon la presse, environ 37 M€ seront payés en actions EOS et 13 M€ en liquide. Être payé en actions, c'est rester exposé au cours de l'acheteur. Finalisation prévue au premier semestre 2027.",
-    "ATS, founded in Munich in 2024, builds autonomous counter-drone software. Press reports say about €37M will be paid in EOS shares and €13M in cash. Being paid in shares means staying exposed to the buyer's share price. Closing is expected in the first half of 2027."
-   ],
-   "o": "Addleshaw Goddard",
-   "u": "https://www.addleshawgoddard.com/en/news/2026/ag-advises-electro-optic-systems-50-million-acquisition-german-defence-technology-company-ats/",
-   "pl": "liquida"
-  },
-  {
-   "c": "fonds",
-   "d": "2026-12-18",
-   "a": 0,
-   "t": [
-    "Les rendements de fonds Sequoia vus par un grand LP",
-    "Sequoia fund returns as seen by a major LP"
-   ],
-   "s": [
-    "Selon les données de l'Université de Californie au 30 juin 2026, un fonds Sequoia de 2020 vaut 3,84 $ par dollar investi, soit 38,3 % par an après frais. Le fonds GGV VII de 2019 n'est qu'à 1,02 $. L'écart entre fonds est très grand, et ces chiffres peuvent encore bouger.",
-    "University of California data as of June 30, 2026 puts a 2020 Sequoia fund at $3.84 per dollar invested, or 38.3% a year after fees. The 2019 GGV VII fund stands at just $1.02. The gap between funds is very wide, and these figures can still move."
-   ],
-   "o": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-   "pl": "fundara"
-  },
-  {
-   "c": "exit",
-   "d": "2026-12-17",
-   "a": 0,
-   "t": [
-    "team.blue prend la majorité d'OtterlyAI, startup sans VC",
-    "team.blue takes a majority stake in OtterlyAI, a startup without VC"
-   ],
-   "s": [
-    "Le groupe européen d'hébergement web entre au capital de cette startup autrichienne, qui suit la visibilité des marques dans les réponses des IA. Le prix n'est pas communiqué. Les trois fondateurs gardent une part et restent aux commandes. Une sortie est possible sans avoir levé de fonds.",
-    "The European web hosting group buys into this Austrian startup, which tracks how visible brands are in AI answers. The price is undisclosed. The three founders keep a stake and stay in charge. An exit is possible without ever raising venture capital."
-   ],
-   "o": "The Next Web",
-   "u": "https://thenextweb.com/news/team-blue-otterlyai-ai-search-acquisition",
-   "pl": "liquida"
-  },
-  {
-   "c": "fonds",
-   "d": "2026-12-17",
-   "a": 180,
-   "t": [
-    "Cogito Capital boucle son deuxième fonds à 180 M€",
-    "Cogito Capital closes its second fund at €180M"
-   ],
-   "s": [
-    "Ce fonds de croissance, basé à Varsovie et New York, dépasse son objectif de 125 M€ et son plafond initial de 150 M€. Le FEI, la BERD et l'IFC figurent parmi les LPs : les institutions publiques comptent beaucoup dans les fonds européens.",
-    "This growth fund, based in Warsaw and New York, beats its €125M target and its initial €150M hard cap. The EIF, EBRD and IFC are among the LPs: public institutions matter a lot in European funds."
-   ],
-   "o": "Cogito Capital",
-   "u": "https://cogitocap.com/general-news/cogito-capital-partners-closes-oversubscribed-cogito-fund-ii-at-e180m-to-back-growth-tech-leaders/",
-   "pl": "fundara"
   }
  ]
 }
