@@ -1,7 +1,87 @@
 {
  "v": 1,
- "at": "2026-12-31",
+ "at": "2027-01-01",
  "items": [
+  {
+   "c": "deal",
+   "d": "2026-12-31",
+   "a": 3.8,
+   "t": [
+    "Arenko lève 3,8 M€, selon le registre britannique",
+    "Arenko raises €3.8M, UK filings show"
+   ],
+   "s": [
+    "Cette société de Londres, qui optimise des batteries de stockage, a émis 308 547 actions à 10,50 £. Elle compte désormais 6 574 707 actions : cela donne une valorisation post-money d'environ 69 M£ (82 M€). Le calcul est simple : prix par action multiplié par nombre total d'actions. Les investisseurs ne sont pas connus.",
+    "This London company, which optimises storage batteries, issued 308,547 shares at £10.50. It now has 6,574,707 shares, which gives a post-money valuation of about £69M (€82M). The maths is simple: price per share times total number of shares. The investors are not known."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/",
+   "pl": "valora"
+  },
+  {
+   "c": "exit",
+   "d": "2026-12-31",
+   "a": 0,
+   "t": [
+    "SD Worx rachète la startup allemande peopleIX",
+    "SD Worx acquires German startup peopleIX"
+   ],
+   "s": [
+    "Le groupe belge de paie et de RH rachète cette startup de Cologne, qui analyse les données RH avec l'IA. Le prix n'est pas communiqué. peopleIX avait levé 2,3 M€ en mars 2025 et compte Earlybird parmi ses investisseurs. Les fondateurs restent : c'est fréquent quand l'acheteur veut garder l'équipe.",
+    "The Belgian payroll and HR group buys this Cologne startup, which analyses HR data with AI. The price is undisclosed. peopleIX had raised €2.3M in March 2025 and counts Earlybird among its backers. The founders stay on: this is common when the buyer wants to keep the team."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/belgiums-sd-worx-acquires-cologne-based-ai-workforce-analytics-startup-peopleix/",
+   "pl": "liquida"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-31",
+   "a": 1.3,
+   "t": [
+    "Vocals lève 1,3 M€ en pré-amorçage à Barcelone",
+    "Barcelona's Vocals raises €1.3M pre-seed"
+   ],
+   "s": [
+    "Abac Nest Ventures mène le tour, avec 4Founders Capital et Athos Capital. La startup, créée en 2026, propose un assistant vocal d'IA que les techniciens de maintenance appellent pendant une réparation. Elle dit avoir déjà des clients payants : à ce stade, c'est un signal fort, à vérifier auprès des clients.",
+    "Abac Nest Ventures leads the round, with 4Founders Capital and Athos Capital. The startup, founded in 2026, offers an AI voice assistant that maintenance technicians call during a repair. It says it already has paying customers: at this stage that is a strong signal, to be checked with the customers."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+   "pl": "gradia"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-31",
+   "a": 1,
+   "t": [
+    "intoDNA lève 1 M€, premier investissement d'un nouveau fonds polonais",
+    "intoDNA raises €1M, a new Polish fund's first investment"
+   ],
+   "s": [
+    "Bitspiration VC finance cette biotech de Cracovie, qui mesure les dommages de l'ADN. C'est le premier investissement de son fonds Biotech III, lancé il y a environ un mois avec un objectif de 50 M€ et 25 sociétés au plus. Un fonds peut commencer à investir avant d'avoir fini de lever.",
+    "Bitspiration VC funds this Krakow biotech, which measures DNA damage. It is the first investment of its Biotech III fund, launched about a month ago with a €50M target and up to 25 companies. A fund can start investing before it has finished raising."
+   ],
+   "o": "EU-Startups",
+   "u": "https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/",
+   "pl": "fundara"
+  },
+  {
+   "c": "deal",
+   "d": "2026-12-31",
+   "a": 0,
+   "t": [
+    "TechCrunch compte 183 nouvelles licornes américaines en 2026",
+    "TechCrunch counts 183 new US unicorns in 2026"
+   ],
+   "s": [
+    "La liste couvre les startups américaines financées par des VC et valorisées plus de 1 Md$ en 2026. La plupart sont liées à l'IA. Les valorisations sont des estimations de Crunchbase et PitchBook : ce ne sont pas des prix de vente.",
+    "The list covers VC-backed US startups valued at over $1B in 2026. Most are tied to AI. The valuations are estimates from Crunchbase and PitchBook: they are not sale prices."
+   ],
+   "o": "TechCrunch",
+   "u": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+   "pl": "valora"
+  },
   {
    "c": "deal",
    "d": "2026-12-31",
@@ -401,86 +481,6 @@
    "o": "SAP",
    "u": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
    "pl": "liquida"
-  },
-  {
-   "c": "deal",
-   "d": "2026-12-22",
-   "a": 0,
-   "t": [
-    "Quantum Systems valorisé 11 Md$ avec une extension de série D",
-    "Quantum Systems hits $11B valuation in Series D extension"
-   ],
-   "s": [
-    "Le fabricant allemand de drones a signé une première partie de son extension de série D, à une valorisation de 11 Md$, contre environ 8 Md$ en juillet. Le montant levé n'est pas communiqué. La clôture finale est prévue début 2027.",
-    "The German drone maker signed the first closing of its Series D extension at an $11B valuation, up from about $8B in July. The amount raised is undisclosed. The final closing is planned for early 2027."
-   ],
-   "o": "WOWTALE",
-   "u": "https://en.wowtale.net/2026/12/25/236667/",
-   "pl": "valora"
-  },
-  {
-   "c": "deal",
-   "d": "2026-12-21",
-   "a": 5.5,
-   "t": [
-    "Clean Slate Clinic lève 4,8 M£ en série A",
-    "Clean Slate Clinic raises £4.8M Series A"
-   ],
-   "s": [
-    "Giant Leap, Rubio Impact Ventures et No Brand Holdings mènent le tour de cette clinique en ligne de sevrage de l'alcool. Une subvention publique britannique de 2,03 M£ s'y ajoute. Une subvention ne donne pas d'actions : elle ne dilue personne.",
-    "Giant Leap, Rubio Impact Ventures and No Brand Holdings lead the round for this online alcohol withdrawal clinic. A £2.03M UK public grant comes on top. A grant gives no shares in return: it dilutes nobody."
-   ],
-   "o": "Tech.eu",
-   "u": "https://tech.eu/2026/12/21/clean-slate-clinic-raises-ps48m-to-expand-its-australian-model-for-at-home-alcohol-treatment/",
-   "pl": "dilutia"
-  },
-  {
-   "c": "deal",
-   "d": "2026-12-21",
-   "a": 0,
-   "t": [
-    "La French Tech a levé 12,1 Md€ en 2026, selon FrenchWeb",
-    "French startups raised €12.1B in 2026, FrenchWeb counts"
-   ],
-   "s": [
-    "Ce décompte s'arrête à la mi-décembre. Mistral AI (3 Md€) et AMI Labs (936 M€) pèsent à elles deux 32,5 % du total. Les chiffres varient selon les sources : il faut toujours regarder la méthode de calcul et la concentration.",
-    "This count stops in mid-December. Mistral AI (€3B) and AMI Labs (€936M) together make up 32.5% of the total. Figures vary between sources: always check the counting method and the concentration."
-   ],
-   "o": "FrenchWeb",
-   "u": "https://www.frenchweb.fr/figures/32-5-des-fonds-leves-par-la-french-tech-en-2026-vont-a-mistral-ai-et-ami-labs/0597c957-48d2-4a16-a56d-c78b053878c6",
-   "pl": "mosaika"
-  },
-  {
-   "c": "fonds",
-   "d": "2026-12-21",
-   "a": 0,
-   "t": [
-    "Les VC vont plus vite et prennent de plus petites parts",
-    "VCs move faster and take smaller stakes"
-   ],
-   "s": [
-    "Une enquête menée auprès de 1 234 investisseurs compare le métier à celui d'il y a dix ans. La part visée au capital passe de 23 % à 13 % en moyenne, la due diligence de 118 à 70 heures, et le délai pour conclure de 83 à 55 jours.",
-    "A survey of 1,234 investors compares the job with ten years ago. The average target stake falls from 23% to 13%, due diligence from 118 to 70 hours, and the time to close a deal from 83 to 55 days."
-   ],
-   "o": "TechCrunch",
-   "u": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-   "pl": "sourcia"
-  },
-  {
-   "c": "deal",
-   "d": "2026-12-21",
-   "a": 21,
-   "t": [
-    "Desert Ant Labs lève 21 M€ en amorçage pour l'IA embarquée",
-    "Desert Ant Labs raises €21M seed for on-device AI"
-   ],
-   "s": [
-    "Plural et Relentless mènent ensemble ce tour d'amorçage. La startup conçoit des modèles d'IA qui tournent directement sur les téléphones et ordinateurs, pour réduire les coûts du cloud et mieux protéger les données.",
-    "Plural and Relentless co-lead this seed round. The startup builds AI models that run directly on phones and laptops, to cut cloud costs and better protect data."
-   ],
-   "o": "Tech.eu",
-   "u": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
-   "pl": "gradia"
   }
  ]
 }
